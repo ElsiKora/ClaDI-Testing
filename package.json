@@ -57,7 +57,7 @@
 		}
 	},
 	"devDependencies": {
-		"@commitlint/cli": "^20.4.2",
+		"@commitlint/cli": "^21.0.0",
 		"@commitlint/config-conventional": "^20.4.2",
 		"@elsikora/cladi": "^2.1.0",
 		"@elsikora/commitizen-plugin-commitlint-ai": "^2.5.0",
